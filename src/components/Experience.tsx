@@ -22,7 +22,7 @@ export function Experience() {
           <div className="absolute left-0 md:left-4 top-0 bottom-0 w-px bg-linear-to-b from-primary/50 via-border to-transparent" />
 
           <div className="space-y-8 sm:space-y-10 md:space-y-12">
-            {data.jobs.map((job) => (
+            {data.experience.map((job) => (
               <div
                 key={job.id}
                 className="relative pl-6 sm:pl-8 md:pl-16 group"

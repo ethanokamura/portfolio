@@ -1,121 +1,201 @@
 {
-  "jobs": [
+  "about": {
+    "intro": "I build web apps and MVPs for startups and small businesses.",
+    "tagline": "Fullstack engineer working in Next.js and React. Marketing sites, custom dashboards, full product MVPs.",
+    "bio": "Fullstack engineer in the SF Bay Area. I've been writing code since I was 9 and shipping real products for about as long as that's been useful. I've been a founding engineer at a venture-backed startup and have delivered work for small businesses and creative professionals. I care about shipping fast, design that doesn't look generic, and the boring infrastructure (tests, CI, deploys) that keeps a product alive after launch.",
+    "education": "B.S. Computer Science, UC Santa Cruz",
+    "location": "SF Bay Area",
+    "email": "ethanokamura3@gmail.com",
+    "availability": "Available for freelance projects",
+    "cta": {
+      "label": "Start a project",
+      "action": "mailto:ethanokamura3@gmail.com"
+    }
+  },
+
+  "services": [
+    {
+      "title": "Custom web applications",
+      "description": "Full-stack apps in Next.js and React. Auth, payments, dashboards, the works. Shipped to production, not a demo."
+    },
+    {
+      "title": "Marketing and portfolio sites",
+      "description": "Fast, custom sites for businesses and creative professionals. Easy to edit later. No page-builder lock-in."
+    },
+    {
+      "title": "Admin dashboards and internal tools",
+      "description": "The back-office side: admin panels, reporting, the tools that run the business behind the public site."
+    },
+    {
+      "title": "MVP builds for founders",
+      "description": "From idea to launched product. I make the hundred small product calls along the way and ship a first version your users and investors can actually use."
+    }
+  ],
+
+  "how_i_work": [
+    {
+      "title": "Scoped and fixed-price",
+      "description": "I scope the work against a clear feature list and quote a fixed price up front. You know what you're getting and what it costs before we start."
+    },
+    {
+      "title": "Built in the open",
+      "description": "I work in visible increments. You're never left wondering where things stand or what you're paying for."
+    },
+    {
+      "title": "Tested and deployed",
+      "description": "Everything ships with automated tests and a real deploy pipeline. It's stable from day one, and your next engineer can build on it instead of rewriting it."
+    },
+    {
+      "title": "You own everything",
+      "description": "All the code lives in your repo. No lock-in, no dependency on me. I keep the engineering right-sized to the job instead of over-building."
+    }
+  ],
+
+  "work": [
+    {
+      "id": "luckybeepress",
+      "name": "LuckyBeePress",
+      "type": "Client — Wholesale e-commerce",
+      "description": "Wholesale storefront for a letterpress business, with a custom Stripe checkout built around their wholesale ordering flow.",
+      "technologies": ["Next.js", "Firebase", "Stripe"],
+      "link": "https://wholesale.luckybeepress.com/",
+      "image": "screens/luckybeepress.webp",
+      "featured": true
+    },
+    {
+      "id": "hawkphoto",
+      "name": "Hawk Photography",
+      "type": "Client — Portfolio site",
+      "description": "A clean, fast portfolio site for a professional photographer.",
+      "technologies": ["Next.js", "Tailwind CSS"],
+      "link": "https://hawk-photography.vercel.app/",
+      "image": "screens/hawkphotography.webp",
+      "featured": true
+    },
+    {
+      "id": "okamurastudio",
+      "name": "Okamura Studio",
+      "type": "Client — Portfolio + admin dashboard",
+      "description": "A creative professional's public portfolio paired with a custom admin dashboard for managing work and clients.",
+      "technologies": ["Next.js", "Tailwind CSS"],
+      "link": "https://studio.okamura.io/",
+      "image": "screens/okamurastudio.webp",
+      "featured": true
+    },
+    {
+      "id": "digitalstorm",
+      "name": "The Digital Storm",
+      "type": "Client — Educational platform",
+      "description": "An educational platform focused on online safety and financial scam prevention.",
+      "technologies": ["Next.js", "Tailwind CSS"],
+      "link": "https://www.thedigitalstorm.com/",
+      "image": "screens/thedigitalstorm.webp",
+      "featured": true
+    }
+  ],
+
+  "experience": [
     {
       "id": "influur",
       "company": "Influur",
       "role": "Fullstack Software Engineer",
       "period": "Jan 2026 - Present",
-      "description": "Platform connecting brands with influencers for marketing collaborations.",
-      "technologies": ["Flutter", "Next.js", "Node.js"]
+      "description": "Creator/influencer marketplace. I own the creator-facing web app — half product work, half platform quality.",
+      "technologies": [
+        "Next.js",
+        "Bun",
+        "Hono",
+        "Playwright",
+        "GitHub Actions",
+        "Sentry"
+      ],
+      "highlights": [
+        "Sole owner of the creator-facing web app replacing the legacy mobile app",
+        "Own the CI/CD pipeline and testing strategy. Raised test coverage from ~20% to ~80% and cut production bugs by 50%",
+        "Drove org-level tooling and automation"
+      ]
     },
     {
       "id": "corkvision",
       "company": "CorkVision",
       "role": "Founding Product Engineer",
       "period": "Jan 2025 - Nov 2025",
-      "description": "AI-powered data analytics platform for the wine industry. Joined as second employee at pre-revenue startup backed by AWS and NVIDIA.",
+      "description": "AI-powered wine analytics platform backed by AWS and NVIDIA Inception. Joined as the second employee.",
       "technologies": ["Flutter", "Node.js", "AWS", "PostgreSQL"],
       "highlights": [
-        "Architected and developed 60%+ of production codebase",
-        "Built custom BI solution saving $10-15K/month",
-        "Led weekly client meetings with beta wineries"
+        "Sole frontend developer and technical lead. Shipped 60%+ of the production codebase across web and mobile",
+        "Designed the service architecture and owned unified web + mobile CI/CD",
+        "Built a custom BI tool that replaced a third-party service and cut $10-15K/mo in recurring costs",
+        "Ran weekly meetings with beta customers to shape the roadmap"
+      ]
+    },
+    {
+      "id": "perfectline-tutoring",
+      "company": "PerfectLine",
+      "role": "Founder / C++ Instructor",
+      "period": "Oct 2022 - May 2024",
+      "description": "Solo tutoring business teaching C++ to 10-15 active clients. Built a production web app for personalized curriculum and progress tracking.",
+      "technologies": ["Next.js", "Firebase", "C++"],
+      "highlights": [
+        "Managed billing, scheduling, and curriculum for 10-15 simultaneous clients",
+        "Wrote a full C++ curriculum covering data structures, OOP, and algorithms"
       ]
     }
   ],
-  "contracts": [
-    {
-      "id": "luckybeepress",
-      "name": "LuckyBeePress",
-      "description": "Wholesale e-commerce site for a local letterpress business with custom checkout flow.",
-      "technologies": ["Next.js", "Firebase", "Stripe"],
-      "link": "https://wholesale.luckybeepress.com/",
-      "image": "screens/luckybeepress.webp"
-    },
-    {
-      "id": "digitalstorm",
-      "name": "The Digital Storm",
-      "description": "Educational platform promoting online safety against financial scams.",
-      "technologies": ["Next.js", "Tailwind CSS"],
-      "link": "https://www.thedigitalstorm.com/",
-      "image": "screens/thedigitalstorm.webp"
-    },
-    {
-      "id": "hawkphoto",
-      "name": "Hawk Photography",
-      "description": "Portfolio website for a professional photographer showcasing their work.",
-      "technologies": ["Next.js", "Tailwind CSS"],
-      "link": "https://hawk-photography.vercel.app/",
-      "image": "screens/hawkphotography.webp"
-    }
-  ],
-  "projects": [
-    {
-      "id": "bentolabs",
-      "name": "BentoLabs",
-      "description": "Automated MVP generation using AI agents. Production-ready codebase templates saving 3-6 months of development time.",
-      "technologies": [
-        "Claude SDK",
-        "Next.js",
-        "Flutter",
-        "Node.js",
-        "Terraform",
-        "AWS"
-      ],
-      "image": "screens/bentolabs.webp",
-      "link": "https://github.com/ethanokamura",
-      "featured": true
-    },
-    {
-      "id": "surfbored",
-      "name": "SurfBored",
-      "description": "Activity and event discovery app designed to get users off their phones and into real experiences.",
-      "technologies": ["Flutter", "Deno", "Hono", "PostgreSQL"],
-      "image": "screens/surfbored.webp",
-      "link": "https://surfbored.app",
-      "featured": true
-    },
-    {
-      "id": "perfectline",
-      "name": "PerfectLine",
-      "description": "Online courses and personal tutoring platform for C++ programming education.",
-      "technologies": ["Next.js", "Firebase", "Tailwind CSS"],
-      "image": "screens/perfectline.webp",
-      "link": "https://perfectline.io",
-      "featured": true
-    },
-    {
-      "id": "catmat",
-      "name": "CatMat",
-      "description": "E-commerce store for premium desk accessories and desk mats.",
-      "technologies": ["Next.js", "Firebase", "Stripe"],
-      "link": "https://catmat.shop"
-    },
-    {
-      "id": "cosmiq",
-      "name": "Cosmiq",
-      "description": "AI-powered markdown note-taking app built in 36 hours at CruzHacks 2025.",
-      "technologies": ["React", "Tauri", "Node.js", "Gemini"],
-      "image": "screens/cosmiq.webp",
-      "link": "https://github.com/ethanokamura/cosmiq"
-    }
-  ],
+
+  "also_built": {
+    "items": [
+      {
+        "id": "bentolabs",
+        "name": "BentoLabs",
+        "description": "A codebase and app-generation system (Jinja templating + Claude) that scaffolds production app foundations across Flutter and Next.js with interchangeable backend runtimes. Built to compress months of MVP setup into days.",
+        "technologies": [
+          "Claude SDK",
+          "Next.js",
+          "Flutter",
+          "Deno",
+          "Node.js",
+          "AWS"
+        ],
+        "image": "screens/bentolabs.webp"
+      },
+      {
+        "id": "surfbored",
+        "name": "SurfBored",
+        "description": "A Bay Area activity-discovery app built to get people off their phones and into real experiences. I led a small team through the full product lifecycle: sprint planning, code review, deploys.",
+        "technologies": ["Flutter", "Deno", "Hono", "PostgreSQL"],
+        "image": "screens/surfbored.webp",
+        "link": "https://surfbored.app"
+      },
+      {
+        "id": "catmat",
+        "name": "CATMAT",
+        "description": "An e-commerce brand and storefront I built for the mechanical keyboard community. Design, build, and Stripe checkout.",
+        "technologies": ["Next.js", "Firebase", "Stripe"],
+        "image": "screens/catmat.webp",
+        "link": "https://catmat.shop"
+      }
+    ]
+  },
+
   "skills": [
-    "C++",
-    "Flutter",
-    "React",
+    "TypeScript",
     "Next.js",
+    "React",
+    "Flutter",
+    "Bun + Hono",
     "Node.js + Express",
-    "Deno + Hono",
-    "PostgreSQL",
-    "Docker",
-    "Python",
-    "Unity"
+    "Drizzle + Postgres",
+    "Playwright",
+    "Stripe",
+    "Claude SDK",
+    "Modern C++"
   ],
-  "about": {
-    "intro": "I build products from zero to one.",
-    "bio": "Started programming at 9 with game development. Now I focus on shipping products that actually matter — from early-stage startups to contract work.",
-    "education": "UC Santa Cruz",
-    "location": "SF Bay Area",
-    "email": "ethanokamura3@gmail.com"
+
+  "contact": {
+    "heading": "Let's talk about your project.",
+    "email": "ethanokamura3@gmail.com",
+    "github": "https://github.com/ethanokamura",
+    "availability": "Currently taking on select freelance projects."
   }
 }

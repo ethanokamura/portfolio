@@ -13,16 +13,16 @@ export function Contracts() {
           <div className="p-2 rounded-lg bg-primary/10 border border-primary/20">
             <Users className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
           </div>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold">Contract Work</h2>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold">Client Work</h2>
         </div>
-        
+
         <p className="text-sm sm:text-base text-muted-foreground mb-8 sm:mb-10 md:mb-12 max-w-xl">
-          Web development projects built for clients, from local businesses to educational platforms.
+          Sites and apps I've built for small businesses, creative professionals, and educational platforms.
         </p>
 
-        {/* Contracts grid */}
+        {/* Work grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
-          {data.contracts.map((contract) => (
+          {data.work.map((contract) => (
             <ContractCard key={contract.id} contract={contract} />
           ))}
         </div>

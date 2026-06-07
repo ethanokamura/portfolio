@@ -20,8 +20,13 @@ export function Hero() {
         <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-md mb-8 sm:mb-10 opacity-0 animate-fade-up stagger-3">
           {data.about.intro}
           <span className="block mt-2 text-sm sm:text-base text-muted-foreground/70">
-            Fullstack engineer specializing in mobile and web applications.
+            {data.about.tagline}
           </span>
+          {data.about.availability && (
+            <span className="block mt-3 sm:mt-4 text-xs sm:text-sm font-mono text-primary">
+              {data.about.availability}
+            </span>
+          )}
         </p>
 
         {/* Social links */}

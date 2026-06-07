@@ -2,8 +2,7 @@ import { Rocket, ExternalLink } from "lucide-react";
 import data from "@/assets/data.json";
 
 export function Projects() {
-  const featuredProjects = data.projects.filter((p) => p.featured);
-  const otherProjects = data.projects.filter((p) => !p.featured);
+  const items = data.also_built.items;
 
   return (
     <section className="py-16 sm:py-20 md:py-32 px-5 sm:px-6 md:px-12 lg:px-24 relative">
@@ -13,34 +12,19 @@ export function Projects() {
           <div className="p-2 rounded-lg bg-primary/10 border border-primary/20">
             <Rocket className="w-4 h-4 sm:w-5 sm:h-5 text-primary" />
           </div>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold">Projects</h2>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold">Also Built</h2>
         </div>
 
         <p className="text-sm sm:text-base text-muted-foreground mb-8 sm:mb-10 md:mb-12 max-w-xl">
-          Personal projects and side ventures I've built to solve problems or explore new technologies.
+          A few of my own projects and side ventures, included for range.
         </p>
 
-        {/* Featured projects - larger cards */}
+        {/* Projects */}
         <div className="space-y-4 sm:space-y-6 mb-10 sm:mb-12">
-          {featuredProjects.map((project) => (
+          {items.map((project) => (
             <FeaturedProjectCard key={project.id} project={project} />
           ))}
         </div>
-
-        {/* Other projects - smaller grid */}
-        {otherProjects.length > 0 && (
-          <>
-            <div className="section-divider mb-8 sm:mb-10 md:mb-12" />
-            <h3 className="font-mono text-xs sm:text-sm text-muted-foreground uppercase tracking-wider mb-4 sm:mb-6">
-              Other Projects
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
-              {otherProjects.map((project) => (
-                <ProjectCard key={project.id} project={project} />
-              ))}
-            </div>
-          </>
-        )}
 
         {/* Skills */}
         <div className="mt-12 sm:mt-14 md:mt-16 pt-10 sm:pt-12 md:pt-16 border-t border-border/50">
@@ -70,7 +54,6 @@ interface Project {
   technologies: string[];
   image?: string;
   link?: string;
-  featured?: boolean;
 }
 
 function FeaturedProjectCard({ project }: { project: Project }) {
@@ -135,49 +118,3 @@ function FeaturedProjectCard({ project }: { project: Project }) {
   );
 }
 
-function ProjectCard({ project }: { project: Project }) {
-  const Wrapper = project.link ? "a" : "div";
-  const wrapperProps = project.link
-    ? {
-        href: project.link,
-        target: "_blank",
-        rel: "noopener noreferrer",
-      }
-    : {};
-
-  return (
-    <Wrapper
-      {...wrapperProps}
-      className="group bg-card/30 backdrop-blur-sm border border-border/50 rounded-xl p-4 sm:p-5 card-hover flex flex-col"
-    >
-      <div className="flex items-start justify-between gap-2 mb-2 sm:mb-3">
-        <h4 className="text-base sm:text-lg font-bold group-hover:text-primary transition-colors">
-          {project.name}
-        </h4>
-        {project.link && (
-          <ExternalLink className="w-4 h-4 text-muted-foreground opacity-50 sm:opacity-0 group-hover:opacity-100 transition-opacity shrink-0" />
-        )}
-      </div>
-
-      <p className="text-xs sm:text-sm text-muted-foreground flex-1 mb-3 sm:mb-4 line-clamp-2">
-        {project.description}
-      </p>
-
-      <div className="flex flex-wrap gap-1.5">
-        {project.technologies.slice(0, 3).map((tech) => (
-          <span
-            key={tech}
-            className="text-[10px] font-mono text-muted-foreground/70"
-          >
-            {tech}
-          </span>
-        ))}
-        {project.technologies.length > 3 && (
-          <span className="text-[10px] font-mono text-muted-foreground/70">
-            +{project.technologies.length - 3}
-          </span>
-        )}
-      </div>
-    </Wrapper>
-  );
-}

@@ -1,6 +1,8 @@
 import { Hero } from "@/components/Hero";
-import { Experience } from "@/components/Experience";
+import { Services } from "@/components/Services";
 import { Contracts } from "@/components/Contracts";
+import { HowIWork } from "@/components/HowIWork";
+import { Experience } from "@/components/Experience";
 import { Projects } from "@/components/Projects";
 import { Contact } from "@/components/Contact";
 
@@ -12,21 +14,29 @@ export default function App() {
 
       <main className="min-h-screen bg-background relative">
         <Hero />
-        
+
         <div className="section-divider mx-5 sm:mx-6 md:mx-12 lg:mx-24" />
-        
-        <Experience />
-        
+
+        <Services />
+
         <div className="section-divider mx-5 sm:mx-6 md:mx-12 lg:mx-24" />
-        
+
         <Contracts />
-        
+
         <div className="section-divider mx-5 sm:mx-6 md:mx-12 lg:mx-24" />
-        
+
+        <HowIWork />
+
+        <div className="section-divider mx-5 sm:mx-6 md:mx-12 lg:mx-24" />
+
+        <Experience />
+
+        <div className="section-divider mx-5 sm:mx-6 md:mx-12 lg:mx-24" />
+
         <Projects />
-        
+
         <div className="section-divider mx-5 sm:mx-6 md:mx-12 lg:mx-24" />
-        
+
         <Contact />
 
         {/* Footer */}
