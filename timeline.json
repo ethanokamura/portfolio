@@ -1,0 +1,83 @@
+{
+  "entries": [
+    {
+      "when": "Dec 2026",
+      "sort": "2026-12",
+      "type": "ship",
+      "title": "This portfolio becomes a changelog",
+      "body": "Rebuilt the page as a timeline of the life below — hero, skills, this changelog and contact — with the GitHub numbers fetched live from the API. The old project tiles and experience list became entries here."
+    },
+    {
+      "when": "Jun 2026",
+      "sort": "2026-06",
+      "type": "work",
+      "title": "PerfectLine LLC · Founder",
+      "body": "Founded a California LLC holding a micro-SaaS portfolio — PerfectIdeas, Shroom, PerfectDB — and freelance work. Its monorepo carries 479 commits across apps, services and shared packages.",
+      "link": "https://perfectline.io"
+    },
+    {
+      "when": "Apr 2026",
+      "sort": "2026-04",
+      "type": "work",
+      "title": "Influur · Full-time",
+      "body": "Went full-time at Influur, the venture-backed creator marketplace: own the creator-facing web app, lead E2E and QA across web and mobile, and own CI/CD."
+    },
+    {
+      "when": "Jan 2026",
+      "sort": "2026-01",
+      "type": "work",
+      "title": "Influur · Contractor",
+      "body": "Started at Influur as a contractor. The testing initiative built there replaced a $100K+/yr managed-testing contract."
+    },
+    {
+      "when": "2025",
+      "sort": "2025-06",
+      "type": "ship",
+      "title": "PerfectIdeas · Live and monetized",
+      "body": "AI-scored startup idea discovery went live and started earning, over a pipeline of 44,000 ideas. Next.js, Claude, pgvector and Stripe.",
+      "link": "https://ideas.perfectline.io"
+    },
+    {
+      "when": "2025",
+      "sort": "2025-06",
+      "type": "ship",
+      "title": "Shroom · Shipped",
+      "body": "Merged pull requests became narrated product videos that re-render themselves when the app changes. Playwright, Claude, ElevenLabs and Remotion.",
+      "link": "https://shroom.live"
+    },
+    {
+      "when": "2025",
+      "sort": "2025-06",
+      "type": "ship",
+      "title": "PerfectDB · Shipped",
+      "body": "A local-first desktop database IDE with a read-only guard, plain-English SQL and an MCP server. Tauri, Rust, React and sqlx."
+    },
+    {
+      "when": "2025 – Jan 2026",
+      "sort": "2025-01",
+      "type": "work",
+      "title": "CorkVision · Founding product engineer",
+      "body": "Founding product engineer at the AWS- and NVIDIA-backed wine analytics startup; built about 60% of the production codebase."
+    },
+    {
+      "when": "2022 – 2026",
+      "sort": "2022-09",
+      "type": "learn",
+      "title": "UC Santa Cruz · B.S. Computer Science",
+      "body": "Graduated 2026, after Cabrillo College."
+    },
+    {
+      "when": "2022 – 2025",
+      "sort": "2022-01",
+      "type": "learn",
+      "title": "Teaching · C++ and Unity",
+      "body": "Ran a home tutoring business teaching C++ for about three years, and taught Unity game development to teens for three years, alongside the degree."
+    },
+    {
+      "when": "Age nine",
+      "type": "learn",
+      "title": "First language: C++",
+      "body": "Wrote the first lines of C++ at age nine. Self-taught ever since."
+    }
+  ]
+}

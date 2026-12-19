@@ -1,6 +1,6 @@
 # portfolio
 
-Ethan Okamura's single-page portfolio, styled with [@perfectline-io/ui](https://www.npmjs.com/package/@perfectline-io/ui) (accent: the package default, iris). One static `index.html`, no build step.
+Ethan Okamura's single-page portfolio, styled with [@perfectline-io/ui](https://www.npmjs.com/package/@perfectline-io/ui) (accent: the package default, iris). The page is a changelog of his life: `index.html` is static markup, `page.js` renders the changelog from `timeline.json` on load and refreshes the hero's GitHub numbers from `/api/stats`, with the static numbers in the HTML kept as fallback. No build step.
 
 To install dependencies:
 
@@ -25,5 +25,30 @@ After editing icons in the markup (`{{icon:NAME}}` placeholders from `pl-ui show
 ```bash
 bun run icons
 ```
+
+## The changelog (`timeline.json`)
+
+`timeline.json` is Ethan's edit surface: the life changelog is data, not markup. `page.js` fetches it on load, sorts entries by `sort` (newest first), groups them under year headings and renders them with the package's timeline component. Entries without a year heading group under "The beginning".
+
+Each entry has:
+
+- `when` — the label shown on the entry, free text (e.g. `"Dec 2026"`, `"2025 – Jan 2026"`, `"Age nine"`).
+- `sort` — ordering only, `YYYY-MM`; it decides the rendered order, not the label. Without it the entry falls back to `when` when that starts with a year, and renders last otherwise.
+- `type` — `work`, `ship`, `learn` or `life`, shown as an outline badge.
+- `title` — the entry heading.
+- `body` — one paragraph of prose.
+- `link` — optional URL, shown under the body as its hostname.
+
+## Live GitHub stats
+
+The hero strip shows three numbers — repos, commits on default branches, and commits in the last 12 months. `index.ts` serves them at `/api/stats` from `stats-cache.json` (generated, gitignored); if the cache is missing or older than 24 hours it spawns `scripts/refresh-stats.ts` in the background and serves the stale cache, or a 503 when there is none. `page.js` updates the three `<dd>` elements by id and keeps the static fallbacks in the HTML on failure.
+
+To refresh the numbers by hand:
+
+```bash
+bun scripts/refresh-stats.ts
+```
+
+It needs two tokens in `.env` (gitignored; `chmod 600`): `GITHUB_TOKEN_PERSONAL` for the ethanokamura account and `GITHUB_TOKEN_WORK` for ethaninfluur, a member of the `influur-corp` org. Get each with `gh auth token` after `gh auth switch -u …` (switch back to ethanokamura when done; never print the tokens). The script counts personal repos plus org repos Ethan has commits in, and writes `{generatedAt, repos, commits, last12, busiest}` to `stats-cache.json`.
 
 This project was created using `bun init` in bun v1.3.10. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.

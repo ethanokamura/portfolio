@@ -13,9 +13,8 @@
     <div class="navbar-inner">
       <a class="navbar-brand" href="#top"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m18 16 4-4-4-4" /> <path d="m6 8-4 4 4 4" /> <path d="m14.5 4-5 16" /></svg>Ethan Okamura</a>
       <nav class="navbar-links header-simple-links" aria-label="Main">
-        <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
+        <a href="#life">Life</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="navbar-end">
@@ -32,9 +31,8 @@
     </div>
     <div class="navbar-sheet" id="header-simple-sheet" popover>
       <nav aria-label="Main">
-        <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
+        <a href="#life">Life</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="theme-switch-row header-simple-sheet-theme">
@@ -50,233 +48,97 @@
   </header>
 
   <main id="top">
-    <section class="section hero-stats">
-      <div class="contain hero-stats-grid">
-        <div class="hero-stats-copy enter-stagger">
-          <p class="eyebrow">Full-stack engineer · Bay Area</p>
-          <h1 class="display">I build products end to end</h1>
-          <p class="lead">From Postgres schema to Playwright tests to the deploy pipeline. Two startups, a venture-backed creator marketplace, and my own micro-SaaS portfolio — web, mobile, data and CI included.</p>
-          <div class="cluster hero-stats-actions">
-            <a class="btn btn-primary btn-lg" href="#projects">See selected work</a>
-            <a class="link-arrow" href="#contact">Get in touch</a>
-          </div>
-        </div>
-
-        <div class="rule-cross">
-          <dl class="tiles hero-stats-tiles">
-            <div class="hero-stats-cell">
-              <dt class="eyebrow-mono">Repos on GitHub</dt>
-              <dd class="hero-stats-value">97</dd>
-              <dd class="text-ui muted">71 of my own, plus 26 work repos at Influur</dd>
-            </div>
-            <div class="hero-stats-cell">
-              <dt class="eyebrow-mono">Default-branch commits</dt>
-              <dd class="hero-stats-value">5,273</dd>
-              <dd class="text-ui muted">2,936 personal + 2,337 work, under my name</dd>
-            </div>
-            <div class="hero-stats-cell">
-              <dt class="eyebrow-mono">Commits, last 12 months</dt>
-              <dd class="hero-stats-value">3,598</dd>
-              <dd class="text-ui muted">December 2025 through December 2026</dd>
-            </div>
-            <div class="hero-stats-cell">
-              <dt class="eyebrow-mono">Busiest month</dt>
-              <dd class="hero-stats-value">479</dd>
-              <dd class="text-ui muted">Commits in October 2026, across both accounts</dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="projects">
+    <section class="section hero-ruled">
       <div class="contain">
-        <div class="section-head section-head-center">
-          <p class="eyebrow">Selected projects</p>
-          <h2 class="title">Six things worth showing</h2>
-          <p class="lead">Consumer apps, developer tools and the design system this very page is styled with.</p>
-        </div>
-
-        <div class="tiles feature-tiles reveal-stagger">
-          <article class="feature-tiles-cell">
-            <span class="icon-tile"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12.296 3.464 3.02 3.956" /> <path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" /> <path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /> <path d="m6.18 5.276 3.1 3.899" /></svg></span>
-            <h3 class="subheading">Shroom</h3>
-            <p class="muted">Merged pull requests become narrated product videos that re-render themselves when the app changes.</p>
-            <p class="eyebrow-mono">Playwright · Claude · ElevenLabs · Remotion</p>
-          </article>
-          <article class="feature-tiles-cell">
-            <span class="icon-tile"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /> <path d="M9 18h6" /> <path d="M10 22h4" /></svg></span>
-            <h3 class="subheading">PerfectIdeas</h3>
-            <p class="muted">AI-scored startup idea discovery, live and monetized, over a pipeline of 44,000 ideas.</p>
-            <p class="eyebrow-mono">Next.js · Claude · pgvector · Stripe</p>
-          </article>
-          <article class="feature-tiles-cell">
-            <span class="icon-tile"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5" rx="9" ry="3" /> <path d="M3 5v14a9 3 0 0 0 18 0V5" /> <path d="M3 12a9 3 0 0 0 18 0" /></svg></span>
-            <h3 class="subheading">PerfectDB</h3>
-            <p class="muted">Local-first desktop database IDE with a read-only guard, plain-English SQL and an MCP server.</p>
-            <p class="eyebrow-mono">Tauri · Rust · React · sqlx</p>
-          </article>
-          <article class="feature-tiles-cell">
-            <span class="icon-tile"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2" /> <line x1="8" x2="16" y1="21" y2="21" /> <line x1="12" x2="12" y1="17" y2="21" /></svg></span>
-            <h3 class="subheading">Surfbored</h3>
-            <p class="muted">An anti-engagement app for deciding real-world plans with friends; four Flutter generations, 600+ commits.</p>
-            <p class="eyebrow-mono">Flutter · BLoC · Bun + Hono</p>
-          </article>
-          <article class="feature-tiles-cell">
-            <span class="icon-tile"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2" /> <rect x="14" y="2" width="8" height="8" rx="1" /></svg></span>
-            <h3 class="subheading">PerfectLine platform</h3>
-            <p class="muted">The monorepo behind it all: platform API, typed SDK, design system, telemetry and CI that auto-publishes packages.</p>
-            <p class="eyebrow-mono">Bun · TypeScript · GitHub Actions</p>
-          </article>
-          <article class="feature-tiles-cell">
-            <span class="icon-tile"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="6" x2="10" y1="11" y2="11" /> <line x1="8" x2="8" y1="9" y2="13" /> <line x1="15" x2="15.01" y1="12" y2="12" /> <line x1="18" x2="18.01" y1="10" y2="10" /> <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" /></svg></span>
-            <h3 class="subheading">Overshot &amp; Office Party</h3>
-            <p class="muted">Realtime multiplayer browser games on Bun WebSockets, each designed and shipped in days.</p>
-            <p class="eyebrow-mono">Bun WebSockets · Fly.io · Drizzle</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section reveal">
-      <div class="contain feature-window">
-        <div class="feature-window-copy">
-          <p class="eyebrow">Deep dive</p>
-          <h2 class="title">From merged PR to narrated video</h2>
-          <p class="lead">Shroom films the real app after a merge: Playwright walks the changed routes, the script is written to the voice-over, and the video re-renders itself when the product changes.</p>
-          <dl class="feature-window-list">
-            <div>
-              <dt><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 6a9 9 0 0 0-9 9V3" /> <circle cx="18" cy="6" r="3" /> <circle cx="6" cy="18" r="3" /></svg>Grounded in the live app.</dt>
-              <dd>Selectors are checked against accessibility-tree snapshots before anything is recorded, so the video shows the real UI.</dd>
-            </div>
-            <div>
-              <dt><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></svg>Voice drives the timeline.</dt>
-              <dd>Each beat gets a word budget; footage is speed-fitted between 0.6× and 1.6× to match the narration.</dd>
-            </div>
-            <div>
-              <dt><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19h8" /> <path d="m4 17 6-6-6-6" /></svg>Never a silent partial.</dt>
-              <dd>A broken flow fails loudly and still produces a stills cut, doubling as a post-merge smoke test.</dd>
-            </div>
-          </dl>
-        </div>
-
-        <div class="frame frame-lg" role="img" aria-label="The Shroom render panel: pull request 482, staging URL set, skip non-UI diffs on, refresh on merge on, draft mode off.">
-          <div class="window" inert>
-            <div class="window-bar"><span>shroom / render</span></div>
-            <div class="feature-window-form">
-              <div class="feature-window-fields">
-                <div class="field">
-                  <label class="label" for="feature-window-branch">Pull request</label>
-                  <input class="input mono" id="feature-window-branch" value="#482">
-                </div>
-                <div class="field">
-                  <label class="label" for="feature-window-output">Staging URL</label>
-                  <input class="input mono" id="feature-window-output" value="staging.shroom.live">
-                </div>
-                <div class="field feature-window-full">
-                  <label class="label" for="feature-window-cmd">Output</label>
-                  <input class="input mono" id="feature-window-cmd" value="1920×1080 · MP4">
-                  <p class="hint">Composed with Remotion, muxed with ffmpeg, uploaded to R2.</p>
-                </div>
-              </div>
-              <div class="feature-window-toggles">
-                <label class="field-row"><input class="toggle" type="checkbox" checked><span><span class="label">Skip non-UI diffs</span><span class="hint">Render nothing when a merge touches no UI routes.</span></span></label>
-                <label class="field-row"><input class="toggle" type="checkbox" checked><span><span class="label">Refresh on merge</span><span class="hint">Re-render the shroom when the app changes.</span></span></label>
-                <label class="field-row"><input class="toggle" type="checkbox"><span><span class="label">Draft before voice</span><span class="hint">Stop before the paid voice and render steps.</span></span></label>
-              </div>
-              <div class="feature-window-foot">
-                <span class="text-ui subtle">Run from the CLI: shroom render --pr 482</span>
-                <span class="cluster"><span class="btn btn-sm btn-ghost">Storyboard</span><span class="btn btn-sm btn-primary">Render</span></span>
+        <div class="hero-ruled-frame">
+          <div class="hero-ruled-main bg-grid bg-center rule-cross">
+            <div class="hero-ruled-copy enter-stagger">
+              <p class="eyebrow-mono">Full-stack engineer · Bay Area</p>
+              <h1 class="display">I build products end to end</h1>
+              <p class="lead">From first C++ at age nine to full-time engineering and my own LLC. The whole page is a changelog — the stack below, the life timeline, and GitHub numbers fetched live.</p>
+              <div class="cluster hero-ruled-actions">
+                <a class="btn btn-primary btn-lg" href="#life">Read the changelog</a>
+                <a class="btn btn-lg" href="#contact"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></svg>Get in touch</a>
               </div>
             </div>
           </div>
+          <dl class="hero-ruled-strip">
+            <div>
+              <dt class="eyebrow-mono">Repos on GitHub</dt>
+              <dd id="stat-repos">97</dd>
+            </div>
+            <div>
+              <dt class="eyebrow-mono">Default-branch commits</dt>
+              <dd id="stat-commits">5,273</dd>
+            </div>
+            <div>
+              <dt class="eyebrow-mono">Commits, last 12 months</dt>
+              <dd id="stat-last12">3,598</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <section class="section reveal" id="skills">
-      <div class="contain feature-checklist">
-        <div class="feature-checklist-head">
+    <section class="section" id="skills">
+      <div class="contain">
+        <div class="section-head">
           <p class="eyebrow">Skills</p>
           <h2 class="title">The stack, area by area</h2>
           <p class="lead">From the browser to the database to the pipeline that ships it — plus the teaching and design background around it.</p>
-          <a class="btn" href="https://github.com/ethanokamura">See the GitHub</a>
         </div>
 
-        <ul class="checklist checklist-lg checklist-cols checklist-ruled">
-          <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Frontend.</strong> Next.js App Router, React 19, Tailwind v4, shadcn/ui.</span></li>
-          <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Mobile.</strong> Flutter with BLoC/Cubit, clean architecture, iOS and Android CI/CD.</span></li>
-          <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Backend.</strong> Bun, Hono, Node.js and Express.</span></li>
-          <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Data.</strong> Drizzle ORM, Neon Postgres, pgvector, Redis, Supabase.</span></li>
-          <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg><span><strong>DevOps and CI/CD.</strong> GitHub Actions, Vercel, Cloud Run, Railway, Fly.io.</span></li>
-          <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Testing and QA.</strong> Playwright E2E, Jest, synthetic monitoring, ESLint rule authoring.</span></li>
-          <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Automation.</strong> Cron orchestration, BullMQ workers, Playwright bots.</span></li>
-          <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg><span><strong>AI engineering.</strong> Anthropic SDK, eval harnesses, structured outputs, MCP servers.</span></li>
-          <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Lower-level.</strong> Modern C++, Go, Python and Rust (Tauri, sqlx).</span></li>
-          <li><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5" /></svg><span><strong>Games and design.</strong> Unity and C# for 10+ years; years as a painter behind the taste for visual quality.</span></li>
+        <ul class="feature-icons reveal-stagger">
+          <li>
+            <h3 class="subheading"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="14" x="2" y="3" rx="2" /> <line x1="8" x2="16" y1="21" y2="21" /> <line x1="12" x2="12" y1="17" y2="21" /></svg>Frontend</h3>
+            <p>Next.js App Router, React 19, Tailwind v4, shadcn/ui — the design system this very page is styled with.</p>
+          </li>
+          <li>
+            <h3 class="subheading"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /> <path d="M12 18h.01" /></svg>Mobile</h3>
+            <p>Flutter with BLoC/Cubit, clean architecture, iOS and Android CI/CD.</p>
+          </li>
+          <li>
+            <h3 class="subheading"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5" rx="9" ry="3" /> <path d="M3 5v14a9 3 0 0 0 18 0V5" /> <path d="M3 12a9 3 0 0 0 18 0" /></svg>Backend &amp; data</h3>
+            <p>Bun, Hono, Node.js; Drizzle ORM, Neon Postgres, pgvector, Redis, Supabase.</p>
+          </li>
+          <li>
+            <h3 class="subheading"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5V2" /> <path d="M8.5 2h7" /> <path d="M14.5 16h-5" /></svg>DevOps &amp; QA</h3>
+            <p>GitHub Actions, Vercel, Cloud Run, Railway, Fly.io; Playwright E2E, Jest, synthetic monitoring.</p>
+          </li>
+          <li>
+            <h3 class="subheading"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20v2" /> <path d="M12 2v2" /> <path d="M16 9v6" /> <path d="M17 20v2" /> <path d="M17 2v2" /> <path d="M2 12h2" /> <path d="M2 17h2" /> <path d="M2 7h2" /> <path d="M20 12h2" /> <path d="M20 17h2" /> <path d="M20 7h2" /> <path d="M7 20v2" /> <path d="M7 2v2" /> <path d="M8 13h4" /> <path d="M8 15v-4a2 2 0 0 1 4 0v4" /> <rect x="4" y="4" width="16" height="16" rx="2" /></svg>AI engineering</h3>
+            <p>Anthropic SDK, eval harnesses, structured outputs, MCP servers.</p>
+          </li>
+          <li>
+            <h3 class="subheading"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" /> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" /> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></svg>Under it all</h3>
+            <p>C++, Go, Python and Rust (Tauri, sqlx); Unity and C# for ten years; years as a painter behind the taste for visual quality.</p>
+          </li>
         </ul>
       </div>
     </section>
 
-    <section class="section reveal" id="experience">
+    <section class="section" id="life">
       <div class="contain">
         <div class="section-head">
-          <p class="eyebrow">Experience</p>
-          <h2 class="title">Where the years went</h2>
-          <p class="lead">Two startups, a day job at a venture-backed marketplace, and the teaching and degree underneath.</p>
+          <p class="eyebrow-mono">Changelog</p>
+          <h2 class="title">Work, ships, learning — in order</h2>
+          <p class="lead">Every job, launch and lesson since the first C++ at age nine. The numbers above are live from GitHub, counted across both accounts; the busiest month was October 2026, with 479 commits.</p>
         </div>
 
-        <ol class="timeline timeline-dated">
-          <li>
-            <p class="timeline-when"><time datetime="2026-06">Jun 2026</time></p>
-            <div class="timeline-body">
-              <p class="subheading">PerfectLine LLC · Founder</p>
-              <p class="muted">California LLC holding a micro-SaaS portfolio — PerfectIdeas, Shroom, PerfectDB — and freelance work. Its monorepo carries 479 commits across apps, services and shared packages.</p>
-            </div>
-          </li>
-          <li aria-current="true">
-            <p class="timeline-when"><time datetime="2026-01">Jan 2026</time><span class="badge badge-outline badge-mono">Now</span></p>
-            <div class="timeline-body">
-              <p class="subheading">Influur · Member of Technical Staff</p>
-              <p class="muted">Venture-backed creator marketplace in the Bay Area; contractor from January 2026, full-time from April. Owns the creator-facing web app, leads E2E and QA across web and mobile, owns CI/CD. The testing initiative replaced a $100K+/yr managed-testing contract.</p>
-            </div>
-          </li>
-          <li class="timeline-done">
-            <p class="timeline-when">2025 – Jan 2026</p>
-            <div class="timeline-body">
-              <p class="subheading">CorkVision · Founding product engineer</p>
-              <p class="muted">AWS- and NVIDIA-backed wine analytics startup; built about 60% of the production codebase.</p>
-            </div>
-          </li>
-          <li class="timeline-done">
-            <p class="timeline-when">2022 – 2026</p>
-            <div class="timeline-body">
-              <p class="subheading">UC Santa Cruz · B.S. Computer Science</p>
-              <p class="muted">Graduated 2026, after Cabrillo College. Self-taught since age 9, with C++ as the first language.</p>
-            </div>
-          </li>
-          <li class="timeline-done">
-            <p class="timeline-when">2022 – 2025</p>
-            <div class="timeline-body">
-              <p class="subheading">Teaching · C++ and Unity</p>
-              <p class="muted">Ran a home tutoring business teaching C++ for about three years and taught Unity game development to teens for three years, alongside the degree.</p>
-            </div>
-          </li>
-        </ol>
+        <div id="changelog"></div>
       </div>
     </section>
 
-    <section class="section cta-panel-section reveal" id="contact">
+    <section class="section-sm" id="contact">
       <div class="contain">
-        <div class="cta-panel bg-grid bg-glow" data-theme="dark">
-          <div class="section-head section-head-center">
-            <p class="eyebrow-mono">Contact</p>
-            <h2 class="title">Let's build something together</h2>
-            <p class="lead">Open to interesting projects and good people to build with. The fastest way is email; the code is all on GitHub.</p>
+        <div class="cta-row rule-cross bg-dots">
+          <div class="cta-row-text">
+            <h2 class="heading">Let's build something together</h2>
+            <p class="muted">Open to interesting projects and good people to build with. The fastest way is email; the code is all on GitHub.</p>
           </div>
-          <div class="cluster cta-panel-actions">
-            <a class="btn btn-primary btn-lg" href="mailto:ethanokamura3@gmail.com">Email Ethan</a>
-            <a class="link-arrow" href="https://github.com/ethanokamura">See the code</a>
+          <div class="cluster cta-row-actions">
+            <a class="btn btn-primary" href="mailto:ethanokamura3@gmail.com">Email Ethan</a>
+            <a class="btn" href="https://github.com/ethanokamura">See the code</a>
           </div>
         </div>
       </div>
@@ -295,9 +157,8 @@
           <div>
             <h2 class="footer-cols-heading">Sections</h2>
             <ul>
-              <li><a href="#projects">Projects</a></li>
               <li><a href="#skills">Skills</a></li>
-              <li><a href="#experience">Experience</a></li>
+              <li><a href="#life">Life</a></li>
               <li><a href="#contact">Contact</a></li>
             </ul>
           </div>
@@ -320,7 +181,7 @@
             <h2 class="footer-cols-heading">This page</h2>
             <ul>
               <li><a href="https://www.npmjs.com/package/@perfectline-io/ui">PerfectLine UI</a></li>
-              <li>One static HTML file</li>
+              <li>HTML, JSON and one small script</li>
               <li>Light, dark and system themes</li>
             </ul>
           </div>
@@ -337,5 +198,6 @@
   </footer>
 
   <script type="module" src="node_modules/@perfectline-io/ui/dist/js/theme.js"></script>
+  <script type="module" src="./page.js"></script>
 </body>
 </html>
