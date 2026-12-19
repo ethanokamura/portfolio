@@ -1,14 +1,8 @@
 const TYPE_LABELS = { work: "Work", ship: "Ship", learn: "Learn", life: "Life" };
-const NO_YEAR_HEADING = "The beginning";
 
 function sortKey(entry) {
   if (entry.sort) return entry.sort;
   return /^\d{4}/.test(entry.when || "") ? entry.when : "";
-}
-
-function yearOf(entry) {
-  const key = sortKey(entry);
-  return /^\d{4}/.test(key) ? key.slice(0, 4) : null;
 }
 
 function linkLabel(href) {
@@ -76,29 +70,14 @@ async function loadTimeline() {
     return ka < kb ? 1 : ka > kb ? -1 : 0;
   });
 
-  const groups = [];
-  for (const entry of entries) {
-    const year = yearOf(entry);
-    const last = groups[groups.length - 1];
-    if (last && last.year === year) last.entries.push(entry);
-    else groups.push({ year, entries: [entry] });
-  }
-
+  const ol = document.createElement("ol");
+  ol.className = "timeline timeline-dated docs-changelog";
   let latest = true;
-  for (const group of groups) {
-    const heading = document.createElement("h3");
-    heading.className = "eyebrow-mono";
-    heading.textContent = group.year ?? NO_YEAR_HEADING;
-    container.appendChild(heading);
-
-    const ol = document.createElement("ol");
-    ol.className = "timeline timeline-dated";
-    for (const entry of group.entries) {
-      ol.appendChild(renderEntry(entry, latest));
-      latest = false;
-    }
-    container.appendChild(ol);
+  for (const entry of entries) {
+    ol.appendChild(renderEntry(entry, latest));
+    latest = false;
   }
+  container.appendChild(ol);
 }
 
 function setStat(id, value) {
