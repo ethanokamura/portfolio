@@ -28,7 +28,7 @@ bun run icons
 
 ## The changelog (`timeline.json`)
 
-`timeline.json` is Ethan's edit surface: the life changelog is data, not markup. `page.js` fetches it on load, sorts entries by `sort` (newest first), groups them under year headings and renders them with the package's timeline component. Entries without a year heading group under "The beginning".
+`timeline.json` is Ethan's edit surface: the life changelog is data, not markup. `page.js` fetches it on load, sorts entries by `sort` (newest first) and renders every entry in one continuous `<ol class="timeline timeline-dated docs-changelog">`, like the package's docs-changelog block. It must stay a single list: the package's timeline fades the line at the end of each list, so one list per year would fade the line at every year boundary. The year lives in each entry's `when` label.
 
 Each entry has:
 
@@ -50,5 +50,13 @@ bun scripts/refresh-stats.ts
 ```
 
 It needs two tokens in `.env` (gitignored; `chmod 600`): `GITHUB_TOKEN_PERSONAL` for the ethanokamura account and `GITHUB_TOKEN_WORK` for ethaninfluur, a member of the `influur-corp` org. Get each with `gh auth token` after `gh auth switch -u …` (switch back to ethanokamura when done; never print the tokens). The script counts personal repos plus org repos Ethan has commits in, and writes `{generatedAt, repos, commits, last12, busiest}` to `stats-cache.json`.
+
+## Static preview
+
+The page is also published as a static artifact at https://ethan-artifacts.dev.perfectline.io/portfolio-build-preview/, from a copy of the repo files in `~/artifacts/drafts/portfolio-preview/` (plus `node_modules`). The preview has no `/api/stats`, so the hero keeps the static fallback numbers; that 404 is expected there. After changing the page, copy the changed files over and republish:
+
+```bash
+artifact update portfolio-build-preview ~/artifacts/drafts/portfolio-preview/index.html --file ~/artifacts/drafts/portfolio-preview/timeline.json --file ~/artifacts/drafts/portfolio-preview/fonts/Geist-Variable.woff2 --file ~/artifacts/drafts/portfolio-preview/fonts/GeistMono-Variable.woff2
+```
 
 This project was created using `bun init` in bun v1.3.10. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
