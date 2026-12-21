@@ -56,9 +56,9 @@ It needs two tokens in `.env` (gitignored; `chmod 600`): `GITHUB_TOKEN_PERSONAL`
 The page is also published as a static artifact at https://ethan-artifacts.dev.perfectline.io/portfolio-build-preview/, from a copy of the repo files in `~/artifacts/drafts/portfolio-preview/` (plus `node_modules`). The preview has no `/api/stats`, so the hero keeps the static fallback numbers; that 404 is expected there. After changing the page, copy the changed files over and republish:
 
 ```bash
-artifact update portfolio-build-preview ~/artifacts/drafts/portfolio-preview/index.html --file ~/artifacts/drafts/portfolio-preview/page.js --file ~/artifacts/drafts/portfolio-preview/timeline.json --file ~/artifacts/drafts/portfolio-preview/fonts/Geist-Variable.woff2 --file ~/artifacts/drafts/portfolio-preview/fonts/GeistMono-Variable.woff2
+artifact update portfolio-build-preview ~/artifacts/drafts/portfolio-preview/index.html --file ~/artifacts/drafts/portfolio-preview/timeline.json
 ```
 
-`artifact update` only picks up a file beside the source that the page does not already have under that name, so a changed file like `page.js` must be passed with `--file` too, or the old version stays published.
+Changed files beside the source that the markup references (`page.js`, the UI package's CSS and `theme.js`) are picked up automatically on update. `timeline.json` is fetched by `page.js` at runtime and is not referenced in the markup, so it still needs `--file`.
 
 This project was created using `bun init` in bun v1.3.10. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
