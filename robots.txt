@@ -1,0 +1,5 @@
+# All crawlers welcome, including AI ones (GPTBot, ClaudeBot, PerplexityBot): the site is meant to be read, summarized and answered from.
+User-agent: *
+Allow: /
+
+Sitemap: https://ethanokamura.io/sitemap.xml

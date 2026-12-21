@@ -41,7 +41,18 @@ Each entry has:
 
 ## Deploy (Cloudflare Pages)
 
-The production site is a Cloudflare Pages project served at ethanokamura.io: build command `bun install && bun run build`, output directory `out`. `bun run build` stages the static files into `out/` (gitignored): `index.html` with the UI package paths flattened to `perfectline-ui.css` and `theme.js`, the package's CSS with its font urls rewritten to the two woff2 files staged beside it, plus `page.js`, `timeline.json` and the font licence `OFL.txt`.
+The production site is a Cloudflare Pages project served at ethanokamura.io: build command `bun install && bun run build`, output directory `out`. `bun run build` stages the static files into `out/` (gitignored): `index.html` with the UI package paths flattened to `perfectline-ui.css` and `theme.js`, the package's CSS with its font urls rewritten to the two woff2 files staged beside it, plus `page.js`, `timeline.json`, the favicons (`icon.svg`, `icon-32.png`), the social card `og-image.png`, `robots.txt`, a generated `sitemap.xml`, a generated `llms.txt` (a markdown summary of the page and its changelog for LLM crawlers) and the font licence `OFL.txt`. The social card is a 1200×630 screenshot of `scripts/og-card.html` in any headless Chrome.
+
+There is no GitHub integration on the Pages project, so deploys are manual. The Cloudflare token and account id live in `~/.cloudflare-portfolio-token`, a two-line env file (`CLOUDFLARE_API_TOKEN=…`, `CLOUDFLARE_ACCOUNT_ID=…`); never print it:
+
+```bash
+bun run build
+export CLOUDFLARE_API_TOKEN=$(sed -n '1s/^CLOUDFLARE_API_TOKEN=//p' ~/.cloudflare-portfolio-token)
+export CLOUDFLARE_ACCOUNT_ID=$(sed -n '2s/^CLOUDFLARE_ACCOUNT_ID=//p' ~/.cloudflare-portfolio-token)
+WRANGLER_HIDE_BANNER=true bunx wrangler pages deploy out --project-name=ethanokamura-portfolio --branch=main
+```
+
+`www.ethanokamura.io` is sent to the bare domain by a one-line script in `index.html`, because the deploy token has no redirect-rule permission and dashboard steps are avoided; for a true 301, add a dashboard Redirect Rule (hostname `www.ethanokamura.io` → `https://ethanokamura.io`, 301, keep path) and delete the script line.
 
 ## Static preview
 
