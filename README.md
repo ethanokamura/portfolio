@@ -1,6 +1,6 @@
 # portfolio
 
-Ethan Okamura's single-page portfolio, styled with [@perfectline-io/ui](https://www.npmjs.com/package/@perfectline-io/ui) (accent: the package default, iris). The page is a changelog of his life: `index.html` is static markup, `page.js` renders the changelog from `timeline.json` on load and refreshes the hero's GitHub numbers from `/api/stats`, with the static numbers in the HTML kept as fallback. The page runs with no build step; `bun run build` only stages a flattened copy in `out/` for the Cloudflare Pages deploy (see below).
+Ethan Okamura's single-page portfolio, styled with [@perfectline-io/ui](https://www.npmjs.com/package/@perfectline-io/ui) (accent: the package default, iris). The page is a changelog of his life: `index.html` is static markup, `page.js` renders the changelog from `timeline.json` on load. The page runs with no build step; `bun run build` only stages a flattened copy in `out/` for the Cloudflare Pages deploy (see below).
 
 To install dependencies:
 
@@ -39,25 +39,13 @@ Each entry has:
 - `body` — one paragraph of prose.
 - `link` — optional URL, shown under the body as its hostname.
 
-## Live GitHub stats
-
-The hero strip shows three numbers — repos, commits on default branches, and commits in the last 12 months. `index.ts` serves them at `/api/stats` from `stats-cache.json` (generated, gitignored); if the cache is missing or older than 24 hours it spawns `scripts/refresh-stats.ts` in the background and serves the stale cache, or a 503 when there is none. `page.js` updates the three `<dd>` elements by id and keeps the static fallbacks in the HTML on failure.
-
-To refresh the numbers by hand:
-
-```bash
-bun scripts/refresh-stats.ts
-```
-
-It needs two tokens in `.env` (gitignored; `chmod 600`): `GITHUB_TOKEN_PERSONAL` for the ethanokamura account and `GITHUB_TOKEN_WORK` for ethaninfluur, a member of the `influur-corp` org. Get each with `gh auth token` after `gh auth switch -u …` (switch back to ethanokamura when done; never print the tokens). The script counts personal repos plus org repos Ethan has commits in, and writes `{generatedAt, repos, commits, last12, busiest}` to `stats-cache.json`.
-
 ## Deploy (Cloudflare Pages)
 
-The production site is a Cloudflare Pages project served at ethanokamura.io: build command `bun install && bun run build`, output directory `out`, Pages Function in `functions/api/stats.ts`. `bun run build` stages the static files into `out/` (gitignored): `index.html` with the UI package paths flattened to `perfectline-ui.css` and `theme.js`, the package's CSS with its font urls rewritten to the two woff2 files staged beside it, plus `page.js`, `timeline.json` and the font licence `OFL.txt`. The Function serves `/api/stats` in production: it counts the GitHub numbers at request time with the same logic as `scripts/refresh-stats.ts` (commit queries run five repos at a time) and caches the JSON for an hour with the Cache API, so GitHub is not queried on every page view. It needs `GITHUB_TOKEN_PERSONAL` and `GITHUB_TOKEN_WORK` as Pages secrets; when it fails it returns 502 and `page.js` keeps the static fallbacks.
+The production site is a Cloudflare Pages project served at ethanokamura.io: build command `bun install && bun run build`, output directory `out`. `bun run build` stages the static files into `out/` (gitignored): `index.html` with the UI package paths flattened to `perfectline-ui.css` and `theme.js`, the package's CSS with its font urls rewritten to the two woff2 files staged beside it, plus `page.js`, `timeline.json` and the font licence `OFL.txt`.
 
 ## Static preview
 
-The page is also published as a static artifact at https://ethan-artifacts.dev.perfectline.io/portfolio-build-preview/, from a copy of the repo files in `~/artifacts/drafts/portfolio-preview/` (plus `node_modules`). The preview has no `/api/stats`, so the hero keeps the static fallback numbers; that 404 is expected there. After changing the page, copy the changed files over and republish:
+The page is also published as a static artifact at https://ethan-artifacts.dev.perfectline.io/portfolio-build-preview/, from a copy of the repo files in `~/artifacts/drafts/portfolio-preview/` (plus `node_modules`). After changing the page, copy the changed files over and republish:
 
 ```bash
 artifact update portfolio-build-preview ~/artifacts/drafts/portfolio-preview/index.html --file ~/artifacts/drafts/portfolio-preview/timeline.json

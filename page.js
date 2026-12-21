@@ -80,23 +80,4 @@ async function loadTimeline() {
   container.appendChild(ol);
 }
 
-function setStat(id, value) {
-  const el = document.getElementById(id);
-  if (el && typeof value === "number") el.textContent = value.toLocaleString("en-US");
-}
-
-async function loadStats() {
-  try {
-    const res = await fetch("/api/stats");
-    if (!res.ok) return;
-    const stats = await res.json();
-    setStat("stat-repos", stats.repos);
-    setStat("stat-commits", stats.commits);
-    setStat("stat-last12", stats.last12);
-  } catch {
-    // keep the static fallbacks in the HTML
-  }
-}
-
 loadTimeline();
-loadStats();
