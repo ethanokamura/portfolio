@@ -1,6 +1,14 @@
 {
   "entries": [
     {
+      "when": "Dec 2026",
+      "sort": "2026-12",
+      "type": "work",
+      "title": "PerfectLine UI",
+      "body": "A modern, professional, open-source UI package using pure CSS. This is the exact UI library that powers our websites.",
+      "link": "https://ui.perfectline.io"
+    },
+    {
       "when": "Jun 2026",
       "sort": "2026-06",
       "type": "work",
