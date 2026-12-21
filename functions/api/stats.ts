@@ -12,9 +12,11 @@ type Env = {
 type Repo = { full_name: string };
 type Commit = { commit: { author: { date: string } } };
 
-declare const cache: {
-  match(request: Request): Promise<Response | undefined>;
-  put(request: Request, response: Response): Promise<void>;
+declare const caches: {
+  default: {
+    match(request: Request): Promise<Response | undefined>;
+    put(request: Request, response: Response): Promise<void>;
+  };
 };
 
 async function gh<T>(token: string, path: string): Promise<T> {
@@ -23,6 +25,7 @@ async function gh<T>(token: string, path: string): Promise<T> {
       Authorization: `Bearer ${token}`,
       Accept: "application/vnd.github+json",
       "X-GitHub-Api-Version": "2022-11-28",
+      "User-Agent": "ethanokamura-portfolio-stats",
     },
   });
   if (!res.ok) throw new Error(`GitHub API ${res.status} for ${path}`);
@@ -101,13 +104,17 @@ async function collectStats(env: Env) {
 }
 
 export async function onRequest(context: { request: Request; env: Env }): Promise<Response> {
-  const cached = await cache.match(context.request);
+  const cached = await caches.default.match(context.request);
   if (cached) return cached;
 
   let body: string;
   try {
     body = JSON.stringify(await collectStats(context.env));
-  } catch {
+  } catch (err) {
+    console.error(
+      "stats collect failed:",
+      err instanceof Error ? `${err.name}: ${err.message}` : String(err),
+    );
     return new Response(JSON.stringify({ error: "stats unavailable" }), {
       status: 502,
       headers: { "Content-Type": "application/json" },
@@ -120,6 +127,6 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
       "Cache-Control": `max-age=${CACHE_TTL_SECONDS}`,
     },
   });
-  await cache.put(context.request, response.clone());
+  await caches.default.put(context.request, response.clone());
   return response;
 }
