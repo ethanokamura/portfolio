@@ -62,6 +62,6 @@ The page is also published as a static artifact at https://ethan-artifacts.dev.p
 artifact update portfolio-build-preview ~/artifacts/drafts/portfolio-preview/index.html --file ~/artifacts/drafts/portfolio-preview/timeline.json
 ```
 
-Changed files beside the source that the markup references (`page.js`, the UI package's CSS and `theme.js`) are picked up automatically on update. `timeline.json` is fetched by `page.js` at runtime and is not referenced in the markup, so it still needs `--file`.
+Changed files beside the source that the markup references (`page.js`, the UI package's CSS and `theme.js`) are picked up automatically on update. `timeline.json` is fetched by `page.js` at runtime and is not referenced in the markup, so it still needs `--file`. The preview copy drops the `canonical` link: the artifact tool refuses a page whose `<link>` carries an absolute URL, and the preview is a look, not a crawl target.
 
 This project was created using `bun init` in bun v1.3.10. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
